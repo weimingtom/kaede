@@ -1,0 +1,18 @@
+﻿PASS     api.lua
+PASS     attrib.lua
+FAIL(1) big.lua :: lua: big.lua:11: assertion failed! | testing string length overflow
+FAIL(1) calls.lua :: lua: calls.lua:250: assertion failed! | testing functions and calls | + | + | + | +
+PASS     code.lua
+PASS     constructs.lua
+PASS     db.lua
+FAIL(1) errors.lua :: lua: errors.lua:75: assertion failed! | testing errors
+PASS     events.lua
+PASS     files.lua
+PASS     literals.lua
+PASS     locals.lua
+PASS     math.lua
+PASS     nextvar.lua
+PASS     pm.lua
+PASS     sort.lua
+PASS     strings.lua
+PASS     vararg.lua
